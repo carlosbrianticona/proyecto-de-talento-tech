@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Super Mario bros",
+    "plataforma": "PC",
+    "genero": "Aventura espacial",
+    "descripcion": "Explorá galaxias y disfruta de las aventuras.",
+    "precio": 18500,
+    "img": "img/images.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Resident evil 5",
+    "plataforma": "PS5",
+    "genero": "Acción y rol",
+    "descripcion": "Sobrevivencia zombie y misiones dificiles.",
+    "precio": 32000,
+    "img": "img/images 2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "GTA San Andreas",
+    "plataforma": "Switch",
+    "genero": "Simulación",
+    "descripcion": "Disfruta de una experiencia con el personaje",
+    "precio": 12900,
+    "img": "img/images 3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Need For Speed",
+    "plataforma": "Xbox",
+    "genero": "Carreras",
+    "descripcion": "Carreras para jugar de modo solitario o multijugador.",
+    "precio": 21000,
+    "img": "img/images 4.jpg"
+  }
+]

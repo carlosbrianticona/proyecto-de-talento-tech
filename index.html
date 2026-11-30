@@ -14,7 +14,7 @@
         <ul>
           <li><a href="./index.html" aria-current="page">Inicio</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
-          <li><button class="carrito" type="button">Carrito (<span id="contador">0</span>)</button></li>
+          <li><a class="carrito" href="./pages/carrito.html">Carrito (<span id="contador">0</span>)</a></li>
         </ul>
       </nav>
     </header>
@@ -34,48 +34,7 @@
 
       <section id="catalogo">
         <h2>Más vendidos de la semana</h2>
-        <div class="grilla">
-          <article class="card">
-            <img src="./img/images.jpg" alt="Nave espacial frente a un planeta cian" />
-            <div class="card-cuerpo">
-              <p class="plataforma">PC · Aventura espacial</p>
-              <h3>Super Mario bros</h3>
-              <p class="descripcion">Explorá galaxias y disfruta de las aventuras.</p>
-              <p class="precio">$18.500</p>
-              <button class="btn" data-juego="Nebula Drift">Agregar al carrito</button>
-            </div>
-          </article>
-          <article class="card">
-            <img src="./img/images 2.jpg" alt="Puerta de una cripta bajo una luna dorada" />
-            <div class="card-cuerpo">
-              <p class="plataforma">PS5 · Acción y rol</p>
-              <h3>Resident evil 5</h3>
-              <p class="descripcion">Sobrevivencia zombie y misiones dificiles.</p>
-              <p class="precio">$32.000</p>
-              <button class="btn" data-juego="Crypt of Ash">Agregar al carrito</button>
-            </div>
-          </article>
-          <article class="card">
-            <img src="./img/images 3.jpg" alt="Granja pixelada con campos y una casa" />
-            <div class="card-cuerpo">
-              <p class="plataforma">Switch · Simulación</p>
-              <h3>GTA San Andreas</h3>
-              <p class="descripcion">Disfruta de una experiencia con el personaje</p>
-              <p class="precio">$12.900</p>
-              <button class="btn" data-juego="Tiny Harvest">Agregar al carrito</button>
-            </div>
-          </article>
-          <article class="card">
-            <img src="./img/images 4.jpg" alt="Auto de carrera en una pista de neón" />
-            <div class="card-cuerpo">
-              <p class="plataforma">Xbox · Carreras</p>
-              <h3>Need For Speed</h3>
-              <p class="descripcion">Carreras para jugar de modo solitario o multijugador.</p>
-              <p class="precio">$21.000</p>
-              <button class="btn" data-juego="Kart Rift">Agregar al carrito</button>
-            </div>
-          </article>
-        </div>
+        <div id="grilla" class="grilla"></div>
       </section>
     </main>
 
@@ -88,5 +47,6 @@
         </ul>
       </nav>
     </footer>
+      <script type="module" src="./js/index.js"></script>
   </body>
 </html>

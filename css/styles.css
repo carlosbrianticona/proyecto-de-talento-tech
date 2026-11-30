@@ -88,7 +88,7 @@ header {
   font-weight: 700;
   padding: 1rem 1.6rem;
   border-radius: 0.6rem;
-  cursor: default;
+  cursor: pointer;
 }
 
 /* ---------- Layout ---------- */
@@ -266,4 +266,46 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn { transition: none; }
+}
+
+/* ---------- Carrito en el header (ahora es un enlace) ---------- */
+.header-nav a.carrito {
+  background: var(--sol);
+  color: var(--oscuro);
+  font-weight: 700;
+}
+.header-nav a.carrito:hover { background: #ffdd8c; color: var(--oscuro); }
+
+/* ---------- Página del carrito ---------- */
+.pagina-carrito { padding-top: 6rem; display: grid; gap: 3rem; justify-items: start; }
+#contenido-carrito { display: grid; gap: 2.4rem; justify-items: start; width: 100%; }
+.lista-carrito { list-style: none; display: grid; gap: 1.6rem; width: 100%; }
+.linea {
+  background: var(--panel);
+  border-radius: 1.2rem;
+  padding: 1.6rem;
+  display: grid;
+  grid-template-columns: 9rem 1fr auto auto;
+  gap: 1.6rem;
+  align-items: center;
+}
+.linea img { width: 9rem; height: 9rem; object-fit: cover; border-radius: 0.8rem; }
+.linea .precio { margin: 0; font-size: 2.2rem; }
+.btn-texto {
+  font: inherit;
+  background: none;
+  border: 0;
+  color: var(--suave);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.btn-texto:hover { color: var(--rosa); }
+.resumen { display: flex; align-items: center; gap: 2.4rem; flex-wrap: wrap; }
+.resumen-total { font-family: "Chakra Petch", sans-serif; font-size: 2.8rem; font-weight: 700; color: var(--sol); }
+.resumen .btn { cursor: pointer; }
+.card .btn { cursor: pointer; }
+
+@media (max-width: 600px) {
+  .linea { grid-template-columns: 7rem 1fr; }
+  .linea img { width: 7rem; height: 7rem; }
 }

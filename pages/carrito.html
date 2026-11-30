@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Carrito | Pixel Plaza</title>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="../index.html">Pixel<span>Plaza</span></a>
+      <nav class="header-nav" aria-label="Principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a class="carrito" href="./carrito.html" aria-current="page">Carrito (<span id="contador">0</span>)</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="pagina-carrito">
+        <h1>Tu carrito</h1>
+        <div id="contenido-carrito"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Brian</p>
+      <nav aria-label="Redes">
+        <ul class="footer-list">
+          <li><img src="../img/whatsapp.png" alt="WhatsApp" /></li>
+          <li><img src="../img/social.png" alt="Discord" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>
